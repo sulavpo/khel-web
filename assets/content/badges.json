@@ -1,0 +1,13 @@
+{
+  "_help": "Default badges, written to the Firestore 'badges' collection by tool/seed_decks.py only when missing. Edit or add badges in the Firebase console. Fields: name, icon (medal, crown, shield, star, trophy, books), measure (stars, perfect, streak, xp, mastered, played, given), goal, order, optional course (nrb, vp, flutter; leave out for every course), and for measure 'given' a list 'to' of student emails.",
+  "badges": {
+    "first-step": {"name": "First step", "icon": "medal", "measure": "stars", "goal": 1, "order": 1},
+    "crown-collector": {"name": "Crown collector", "icon": "crown", "measure": "stars", "goal": 5, "order": 2},
+    "perfectionist": {"name": "Perfectionist", "icon": "shield", "measure": "perfect", "goal": 3, "order": 3},
+    "week-warrior": {"name": "Week warrior", "icon": "star", "measure": "streak", "goal": 7, "order": 4},
+    "xp-hunter": {"name": "XP hunter", "icon": "trophy", "measure": "xp", "goal": 500, "order": 5},
+    "memory-master": {"name": "Memory master", "icon": "books", "measure": "mastered", "goal": 20, "order": 6},
+    "game-player": {"name": "Game player", "icon": "medal", "measure": "played", "goal": 10, "order": 7},
+    "teachers-star": {"name": "Teacher's star", "icon": "star", "measure": "given", "goal": 1, "order": 8, "to": []}
+  }
+}
